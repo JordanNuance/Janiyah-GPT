@@ -4,9 +4,9 @@ An AI Literacy, Prompt Engineering, Academic, and Career Coaching Co-Pilot devel
 
 ## Purpose
 
-[Janiyah GPT](https://chatgpt.com/g/g-68fe10a0c2cc819189535e83ddfd6b5e-janiyah) helps learners connect AI literacy with identity,
-reflection, portfolio development, career exploration,
+Janiyah GPT helped learners connect AI literacy with identity, reflection, portfolio development, career exploration,
 and ethical technology use.
+Note: Open AI retired personal GPTs. As a result, I migrated Janiyah GPT to a Plug-In and it is no longer available to the public.
 
 ## Focus Areas
 
