@@ -1,6 +1,6 @@
 # Janiyah-GPT
 
-An AI Literacy, Prompt Engineering, Academic, and Career Coaching Co-Pilot developed as part of the Black-Liberation.Tech ecosystem.
+An AI Literacy, Prompt Engineering, Academic, and Career Coaching Co-Pilot developed as part of the Black-Liberation.Tech ecosystem. Update: [The Evolution of Ami & Janiyah GPT](https://www.jordan-nuance.com/blog/the-evolution-of-ami-and-janiyah-ai-gpts)
 
 ## Purpose
 
